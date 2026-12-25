@@ -1,9 +1,185 @@
-@import 'tailwindcss';
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+header {
+    background-color: #e0ecff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+main {
+    padding: 30px 40px;
+}
+
+main h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 16px;
+}
+
+footer {
+    background-color: #e0ecff;
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer nav {
+    justify-content: center;
+}
+
+nav span {
+    font-size: 14px;
+    color: #333;
+}
+
+nav button {
+    background-color: #c75b52;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.password-reset-form {
+    width: 350px;
+    margin: 30px auto;
+}
+
+.password-reset-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.password-reset-form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom:20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.password-reset-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.password-reset-tittle {
+    text-align: center;
+}
+
+.password-reset-description {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.password-reset-back {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 40px;
+}
+
+.site-header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.register-main {
+    text-align: center;
+}
+
+.register-form {
+    width: 450px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.register-form label {
+    display: inline-block;
+    width: 160px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.register-form input {
+    width: 250px;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.login-main {
+    text-align: center;
+}
+
+.login-form {
+    width: 450px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.login-form label {
+    display: inline-block;
+    width: 130px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.login-form input {
+    width: 250px;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+
+.login-button {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-forgot {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 20px 0;
+    text-align: center;
 }
